@@ -1,0 +1,16 @@
+MLX es el framework de machine learning de código abierto creado por Apple específicamente para los chips Apple Silicon (serie M). Piénsalo como el equivalente local a PyTorch/JAX para Mac, pero diseñado alrededor de la memoria unificada
+
+Qué hace distinto a MLX
+
+Memoria unificada sin copias extra
+API Familiar y transformaciones
+Ecosistema práctico
+Límite clave
+
+MLX vs Ollama 
+Rol	Framework nativo y runtime de bajo/medio nivel en Apple Silicon	Gestor/servidor de modelos con CLI y API local
+Formatos	Pesos MLX (p. ej. mlx-community en Hugging Face)	Históricamente GGUF (llama.cpp / Metal), con soporte de backend MLX en versiones recientes
+Ventaja en Mac	Suele exprimir mejor velocidad/memoria en 4-bit y fine-tuning local	Ergonomía, gestión de tags y servidor listo para apps
+
+Notas adicionales
+Si vas a hacer LoRA/QLoRA o experimentos finos: anota tu flujo con mlx-lm por separado de los presets de Ollama.Si te interesa lo más nuevo de Ollama: revisa si tu versión ya soporta el backend MLX en tu equipo (en tu M1 Max de 32 GB el techo real de GPU sigue marcando qué entra sin swap).
