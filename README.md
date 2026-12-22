@@ -1,5 +1,6 @@
 
 
+
 <img width="831" height="494" alt="Screenshot 2026-12-22 at 10 48 25 AM" src="https://github.com/user-attachments/assets/384886cd-f26c-4b3f-9eaa-c935abc43ae5" />
 
 
@@ -114,4 +115,4 @@ options:
   --num-draft-tokens NUM_DRAFT_TOKENS
                         Number of tokens to draft when using speculative decoding.
 ```
-
+<img width="831" height="494" alt="Screenshot 2026-12-22 at 11 06 44 AM" src="https://github.com/user-attachments/assets/f4944763-3d4f-4f75-9b3b-b0b0836b1fc8" />
