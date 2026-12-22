@@ -1,4 +1,7 @@
 <img width="831" height="494" alt="Screenshot 2026-12-22 at 10 48 25 AM" src="https://github.com/user-attachments/assets/384886cd-f26c-4b3f-9eaa-c935abc43ae5" />
+
+
+
 # MLX + Qwen Lab (M1 Max 32GB)
 
 Notas, recetas de entorno y scripts de utilidad para correr, cuantizar y hacer *fine-tuning* (**LoRA / QLoRA**) con modelos **Qwen** de forma nativa en Apple Silicon usando **MLX** (`mlx-lm`), con **Ollama** como opción secundaria.
