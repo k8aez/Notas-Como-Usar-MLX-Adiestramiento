@@ -19,3 +19,10 @@ mlx-qwen-lab/
 ├── configs/                   # Configs YAML/JSON para LoRA / QLoRA
 ├── scripts/                   # Utilidades Python / CLI
 └── .gitignore                 # Excluye pesos, cachés y bases de datos pesadas
+
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -U mlx-lm
+```
