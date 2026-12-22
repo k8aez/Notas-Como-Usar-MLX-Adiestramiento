@@ -21,7 +21,7 @@ mlx-qwen-lab/
 └── .gitignore                 # Excluye pesos, cachés y bases de datos pesadas
 
 
-```
+```text
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -U mlx-lm
