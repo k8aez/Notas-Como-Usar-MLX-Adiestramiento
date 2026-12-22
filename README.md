@@ -1,3 +1,5 @@
+
+
 <img width="831" height="494" alt="Screenshot 2026-12-22 at 10 48 25 AM" src="https://github.com/user-attachments/assets/384886cd-f26c-4b3f-9eaa-c935abc43ae5" />
 
 
@@ -31,6 +33,7 @@ source .venv/bin/activate
 pip install -U mlx-lm
 ```
 ______________________________________________________________________________________________
+<img width="831" height="494" alt="Screenshot 2026-12-22 at 11 00 15 AM" src="https://github.com/user-attachments/assets/576c1dcc-781c-4ddd-b6e2-6b1529a8972c" />
 ```text
 usage: mlx_lm [-h] [--model MODEL] [--trust-remote-code] [--adapter-path ADAPTER_PATH]
               [--extra-eos-token EXTRA_EOS_TOKEN [EXTRA_EOS_TOKEN ...]] [--system-prompt SYSTEM_PROMPT]
